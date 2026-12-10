@@ -1,0 +1,35 @@
+# Unreal Engine generated directories
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Local plugin binaries & intermediates
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE & project files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcworkspace
+*.xcodeproj
+
+# Build artifacts & logs
+*.log
+*.pdb
+*.obj
+*.pch
+*.ipch
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
